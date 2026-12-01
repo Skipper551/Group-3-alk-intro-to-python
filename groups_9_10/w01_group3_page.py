@@ -6,7 +6,7 @@ from ml_base import load_titanic
 from w01_group3_early_stop import TrainingCurve
 
 st.title("⏱️ How long should a neural network learn?")
-st.caption("Card 3 · Team: Malcolm, Hubert, Alexandre")
+st.caption("Card 3 · Team: Adrian, [first names]")
 
 
 @st.cache_resource                                   # trained ONCE per network size - not on every click
